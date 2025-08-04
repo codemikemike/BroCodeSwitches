@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BroCodeSwitches", "BroCodeSwitches.csproj", "{DE39A7F6-D159-4623-BEBD-B4ECBE87417F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DE39A7F6-D159-4623-BEBD-B4ECBE87417F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE39A7F6-D159-4623-BEBD-B4ECBE87417F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE39A7F6-D159-4623-BEBD-B4ECBE87417F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE39A7F6-D159-4623-BEBD-B4ECBE87417F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {17D3FE6D-66AB-4CA1-8AF3-05CE830BFED4}
+	EndGlobalSection
+EndGlobal
